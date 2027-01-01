@@ -2,8 +2,8 @@
 // @name         TwitchShield Legacy Swap
 // @namespace    https://github.com/naustagic/TwitchShield
 // @version      1.56
-// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js
-// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js
+// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-swap/legacy-swap.user.js
+// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-swap/legacy-swap.user.js
 // @description  Legacy fallback solution for blocking Twitch ads (legacy-swap)
 // @author       naustagic (based on pixeltris/TwitchAdSolutions)
 // @match        *://*.twitch.tv/*

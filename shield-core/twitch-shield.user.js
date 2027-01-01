@@ -3,8 +3,8 @@
 // @namespace    https://github.com/naustagic/TwitchShield
 // @version      38.0.0-shield
 // @description  Block Twitch SSAI ads cleanly with Source-quality codec matching, pre-warmed fallback, and zero-pause HLS stripping
-// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js
-// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js
+// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js
+// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js
 // @author       naustagic (based on pixeltris/TwitchAdSolutions & cleanlock)
 // @match        *://*.twitch.tv/*
 // @run-at       document-start

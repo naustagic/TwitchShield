@@ -3,8 +3,8 @@
 // @namespace    https://github.com/naustagic/TwitchShield
 // @version      1.1
 // @description  Legacy ad-segment stripping script (use TwitchShield Core instead)
-// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js
-// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js
+// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-strip/legacy-strip.user.js
+// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-strip/legacy-strip.user.js
 // @author       naustagic (based on pixeltris/TwitchAdSolutions)
 // @match        *://*.twitch.tv/*
 // @run-at       document-start

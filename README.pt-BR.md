@@ -25,21 +25,21 @@
 
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js"><img src="assets/card-tampermonkey.svg" alt="Instalar com Tampermonkey" width="32%" /></a>
-<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js"><img src="assets/card-violentmonkey.svg" alt="Instalar com Violentmonkey" width="32%" /></a>
-<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield-ublock.js"><img src="assets/card-ublock.svg" alt="Script uBlock Origin MV2" width="32%" /></a>
+<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js"><img src="assets/card-tampermonkey.svg" alt="Instalar com Tampermonkey" width="32%" /></a>
+<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js"><img src="assets/card-violentmonkey.svg" alt="Instalar com Violentmonkey" width="32%" /></a>
+<a href="https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield-ublock.js"><img src="assets/card-ublock.svg" alt="Script uBlock Origin MV2" width="32%" /></a>
 
 <br /><br />
 
-[![Instalar Legado Legacy Swap](https://img.shields.io/badge/INSTALAR%20LEGADO-LEGACY--SWAP-4B5563?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js)
+[![Instalar Legado Legacy Swap](https://img.shields.io/badge/INSTALAR%20LEGADO-LEGACY--SWAP-4B5563?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-swap/legacy-swap.user.js)
 
 </div>
 
 | Script | Motor | Ideal Para | Link Direto |
 | :--- | :--- | :--- | :--- |
-| **TwitchShield Core (Userscript)** | Pre-warm Source + matching de codec + saída sem pausa | Chrome, Edge, Brave, Firefox, Opera, Safari | [Instalar `twitch-shield.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js) |
-| **TwitchShield Core (uBlock Origin)** | Mesmo motor v38.0 para uBO MV2 | Firefox / uBlock Origin com `userResourcesLocation` | [Abrir `twitch-shield-ublock.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield-ublock.js) |
-| **Legacy Swap** | Fallback legado em baixa resolução | Alternativa caso o TwitchShield Core apresente problemas | [Instalar `legacy-swap.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js) |
+| **TwitchShield Core (Userscript)** | Pre-warm Source + matching de codec + saída sem pausa | Chrome, Edge, Brave, Firefox, Opera, Safari | [Instalar `twitch-shield.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js) |
+| **TwitchShield Core (uBlock Origin)** | Mesmo motor v38.0 para uBO MV2 | Firefox / uBlock Origin com `userResourcesLocation` | [Abrir `twitch-shield-ublock.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield-ublock.js) |
+| **Legacy Swap** | Fallback legado em baixa resolução | Alternativa caso o TwitchShield Core apresente problemas | [Instalar `legacy-swap.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-swap/legacy-swap.user.js) |
 
 > [!WARNING]
 > **Usa Chrome / Edge / Brave com uBlock Origin Lite (Manifest V3)?**
@@ -60,7 +60,7 @@
    - Abra `chrome://extensions`
    - Clique em **Detalhes** no Tampermonkey ou Violentmonkey
    - Ative **Permitir scripts de usuário** *(Allow user scripts — sem isso o script não é injetado)*
-3. **Clique em um dos botões de Instalação 1-Clique acima** (ou acesse [`twitch-shield.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js)).
+3. **Clique em um dos botões de Instalação 1-Clique acima** (ou acesse [`twitch-shield.user.js`](https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js)).
    - O gerenciador intercepta o arquivo `.user.js` automaticamente e abre a tela de importação — clique em **Instalar**.
 4. **Atualize a Twitch** (`F5`). Abra o Console do DevTools (`F12`) e confirme que `hookWorkerFetch (TwitchShield)` aparece nos logs.
 
@@ -76,7 +76,7 @@
 3. Na aba **Configurações** (`Settings`), marque **Sou um usuário avançado** (`I am an advanced user`) e clique na **engrenagem** que aparecer ao lado.
 4. Altere o valor de `userResourcesLocation` para:
    ```text
-   https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield-ublock.js
+   https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield-ublock.js
    ```
    *(Se já houver outra URL configurada, adicione um espaço antes de colar a nova URL.)*
 5. Clique em **Aplicar alterações** e desative/reative o uBlock Origin (ou reinicie o navegador).

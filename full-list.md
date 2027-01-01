@@ -34,13 +34,13 @@
 
 - https://greasyfork.org/en/scripts/371186-twitch-mute-ads-and-optionally-hide-them/code
   - Mute ads and optionally hide them (tweak the settings at the top of the script).
-- `TwitchShield Core` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js) / [uBlock Origin](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield-ublock.js)
+- `TwitchShield Core` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield.user.js) / [uBlock Origin](https://raw.githubusercontent.com/naustagic/TwitchShield/main/shield-core/twitch-shield-ublock.js)
   - Pre-warms Source-quality backup playlists, matches codec/resolution/framerate, and performs zero-pause ad exit with container-matched HLS stripping.
-- `TwitchShield Legacy Swap` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js)
+- `TwitchShield Legacy Swap` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-swap/legacy-swap.user.js)
   - Legacy fallback that attempts to get a clean stream (low resolution).
   - If it fails to get a clean stream it removes ad segments.
   - Not recommended unless `TwitchShield Core` has issues on your setup.
-- `TwitchShield Legacy Strip` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js)
+- `TwitchShield Legacy Strip` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/main/legacy-strip/legacy-strip.user.js)
   - Strips ad segments (no playback until ad-free stream is found).
   - Not recommended; `TwitchShield Core` is a better script.
 
