@@ -17,12 +17,12 @@
 - `Purple AdBlock` - [chrome](https://chrome.google.com/webstore/detail/purple-adblock/lkgcfobnmghhbhgekffaadadhmeoindg) / [firefox](https://addons.mozilla.org/en-US/firefox/addon/purpleadblock/) / [userscript](https://raw.githubusercontent.com/arthurbolsoni/Purple-adblock/refs/heads/main/platform/tampermonkey/dist/purpleadblocker.user.js) / [code](https://github.com/arthurbolsoni/Purple-adblock/)
   - Replaces ad segments with ad-free segments. Can use a proxy fallback. Removes ad segments if both methods fail (no playback until ad-free stream is found).
 - `AdGuard Extra` - [chrome](https://chrome.google.com/webstore/detail/adguard-extra-beta/mglpocjcjbekdckiahfhagndealpkpbj) / [firefox](https://github.com/AdguardTeam/AdGuardExtra/#firefox) / [userscript](https://userscripts.adtidy.org/release/adguard-extra/1.0/adguard-extra.user.js)
-  - Forked from `vaft` (should behave similarly to `vaft`). Attempts to get a high resolution clean stream as fast as it can.
+  - Attempts to get a high resolution clean stream as fast as it can.
 - `TTV Ad Mute` - [firefox](https://addons.mozilla.org/en-US/firefox/addon/twitch-tv-ad-mute/) / [code](https://github.com/drj101687/ttv-ad-mute)
   - Automatically mutes/unmutes appropriate Twitch tabs when the tab starts playing ads.
   - Covers the ad player with a black box when ads are playing.
   - Muting the browser Tab avoids negatively impacting metrics for the Streamer and prevents twitch-drops from being disabled.
-  
+
 ---
 
 *Compile from source*
@@ -34,16 +34,15 @@
 
 - https://greasyfork.org/en/scripts/371186-twitch-mute-ads-and-optionally-hide-them/code
   - Mute ads and optionally hide them (tweak the settings at the top of the script).
-- `vaft` - [userscript](https://github.com/pixeltris/TwitchAdSolutions/raw/master/vaft/vaft.user.js)
-  - Attempts to get a clean stream as fast as it can.
-  - If it fails to get a clean stream it removes ad segments (no playback until ad-free stream is found).
-- `video-swap-new` - [userscript](https://github.com/pixeltris/TwitchAdSolutions/raw/master/video-swap-new/video-swap-new.user.js)
-  - Attempts to get a clean stream (low resolution).
-  - If it fails to get a clean stream it removes ad segments (no playback until ad-free stream is found).
-  - Not recommended, `vaft` is a better script.
-- `strip` - [userscript](https://github.com/pixeltris/TwitchAdSolutions/raw/master/strip/strip.js)
+- `TwitchShield Core` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield.user.js) / [uBlock Origin](https://raw.githubusercontent.com/naustagic/TwitchShield/master/shield-core/twitch-shield-ublock.js)
+  - Pre-warms Source-quality backup playlists, matches codec/resolution/framerate, and performs zero-pause ad exit with container-matched HLS stripping.
+- `TwitchShield Legacy Swap` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js)
+  - Legacy fallback that attempts to get a clean stream (low resolution).
+  - If it fails to get a clean stream it removes ad segments.
+  - Not recommended unless `TwitchShield Core` has issues on your setup.
+- `TwitchShield Legacy Strip` - [userscript](https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js)
   - Strips ad segments (no playback until ad-free stream is found).
-  - Not recommended, `vaft` is a better script.
+  - Not recommended; `TwitchShield Core` is a better script.
 
 ## Applications / third party websites
 - `streamlink` - [code](https://github.com/streamlink/streamlink) / [website](https://streamlink.github.io/streamlink-twitch-gui/)

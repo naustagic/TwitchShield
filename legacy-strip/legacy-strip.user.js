@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         TwitchAdSolutions (strip) - BAD, DON'T USE THIS
-// @namespace    https://github.com/pixeltris/TwitchAdSolutions
-// @version      1.0
-// @description  Multiple solutions for blocking Twitch ads (strip)
-// @updateURL    https://github.com/pixeltris/TwitchAdSolutions/raw/master/strip/strip.user.js
-// @downloadURL  https://github.com/pixeltris/TwitchAdSolutions/raw/master/strip/strip.user.js
-// @author       pixeltris
+// @name         TwitchShield Legacy Strip - Not Recommended
+// @namespace    https://github.com/naustagic/TwitchShield
+// @version      1.1
+// @description  Legacy ad-segment stripping script (use TwitchShield Core instead)
+// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js
+// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-strip/legacy-strip.user.js
+// @author       naustagic (based on pixeltris/TwitchAdSolutions)
 // @match        *://*.twitch.tv/*
 // @run-at       document-start
 // @inject-into  page

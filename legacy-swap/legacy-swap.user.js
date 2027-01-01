@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         TwitchAdSolutions (video-swap-new)
-// @namespace    https://github.com/pixeltris/TwitchAdSolutions
-// @version      1.55
-// @updateURL    https://github.com/pixeltris/TwitchAdSolutions/raw/master/video-swap-new/video-swap-new.user.js
-// @downloadURL  https://github.com/pixeltris/TwitchAdSolutions/raw/master/video-swap-new/video-swap-new.user.js
-// @description  Multiple solutions for blocking Twitch ads (video-swap-new)
-// @author       pixeltris
+// @name         TwitchShield Legacy Swap
+// @namespace    https://github.com/naustagic/TwitchShield
+// @version      1.56
+// @updateURL    https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js
+// @downloadURL  https://raw.githubusercontent.com/naustagic/TwitchShield/master/legacy-swap/legacy-swap.user.js
+// @description  Legacy fallback solution for blocking Twitch ads (legacy-swap)
+// @author       naustagic (based on pixeltris/TwitchAdSolutions)
 // @match        *://*.twitch.tv/*
 // @run-at       document-start
 // @inject-into  page

@@ -5,8 +5,8 @@ on:
     branches:
       - master
     paths:
-      - "vaft/**"
-      - "video-swap-new/**"
+      - "shield-core/**"
+      - "legacy-swap/**"
 
 jobs:
   create-release:

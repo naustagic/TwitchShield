@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" width="360" height="170" role="img" aria-label="Install with Tampermonkey">
+  <defs>
+    <linearGradient id="tmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b151a"/>
+      <stop offset="100%" stop-color="#0f2933"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="170" rx="14" fill="url(#tmBg)" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Tampermonkey-inspired emblem -->
+  <g transform="translate(22, 26)">
+    <rect width="46" height="46" rx="10" fill="#00485B" stroke="#2DD4BF" stroke-opacity="0.6"/>
+    <circle cx="15" cy="23" r="6" fill="#FFFFFF"/>
+    <circle cx="31" cy="23" r="6" fill="#FFFFFF"/>
+    <circle cx="15" cy="23" r="2.5" fill="#00485B"/>
+    <circle cx="31" cy="23" r="2.5" fill="#00485B"/>
+  </g>
+  <text x="82" y="45" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Tampermonkey</text>
+  <text x="82" y="66" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#99F6E4">Chrome / Edge / Brave / Firefox / Safari</text>
+  <text x="22" y="102" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#CBD5E1">Recommended for Manifest V3 browsers.</text>
+  <!-- 1-Click CTA Pill -->
+  <g transform="translate(22, 118)">
+    <rect width="316" height="34" rx="8" fill="#14B8A6" fill-opacity="0.20" stroke="#2DD4BF" stroke-opacity="0.75">
+      <animate attributeName="fill-opacity" values="0.18;0.32;0.18" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="20" cy="17" r="4" fill="#2DD4BF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="164" y="22" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#CCFBF1" letter-spacing="0.5">INSTALL (twitch-shield.user.js)</text>
+  </g>
+</svg>
